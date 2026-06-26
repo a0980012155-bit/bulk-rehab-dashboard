@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Activity, BarChart3, BookOpen, CalendarCheck, Dumbbell, Settings, SquarePen } from "lucide-react";
+import { Activity, BarChart3, BookOpen, CalendarCheck, Dumbbell, HelpCircle, Settings, SquarePen } from "lucide-react";
 import { PwaRegister } from "@/components/pwa-register";
 import "./globals.css";
 
@@ -34,6 +34,7 @@ const navItems = [
   { href: "/weekly-review", label: "每週回顧", icon: Activity },
   { href: "/rehab-settings", label: "復健設定", icon: Settings },
   { href: "/exercise-library", label: "動作庫", icon: BookOpen },
+  { href: "/guide", label: "使用指南", icon: HelpCircle },
   { href: "/settings", label: "設定", icon: Settings }
 ];
 
