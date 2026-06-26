@@ -25,6 +25,7 @@ for (const file of htmlFiles) {
     .replaceAll('src="/_next/', `src="${prefix}/_next/`)
     .replaceAll('href="/manifest.webmanifest"', `href="${prefix}/manifest.webmanifest"`)
     .replaceAll('href="/icons/', `href="${prefix}/icons/`)
+    .replaceAll('href="./icons/', `href="${prefix}/icons/`)
     .replaceAll('href="/"', 'href="./index.html"')
     .replaceAll('href="/daily-log"', 'href="./daily-log.html"')
     .replaceAll('href="/workout-plan"', 'href="./workout-plan.html"')

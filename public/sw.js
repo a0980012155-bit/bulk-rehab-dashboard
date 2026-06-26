@@ -1,16 +1,16 @@
 const CACHE_NAME = "bulk-dashboard-v1";
 const APP_SHELL = [
-  "/",
-  "/daily-log",
-  "/workout-plan",
-  "/training-log",
-  "/settings",
-  "/offline.html",
-  "/manifest.webmanifest",
-  "/icons/icon-192.png",
-  "/icons/icon-512.png",
-  "/icons/maskable-512.png",
-  "/icons/apple-touch-icon.png"
+  "./",
+  "./daily-log.html",
+  "./workout-plan.html",
+  "./training-log.html",
+  "./settings.html",
+  "./offline.html",
+  "./manifest.webmanifest",
+  "./icons/icon-192.png",
+  "./icons/icon-512.png",
+  "./icons/maskable-512.png",
+  "./icons/apple-touch-icon.png"
 ];
 
 self.addEventListener("install", (event) => {
@@ -48,7 +48,7 @@ self.addEventListener("fetch", (event) => {
         })
         .catch(async () => {
           const cached = await caches.match(request);
-          return cached || caches.match("/offline.html");
+          return cached || caches.match("./offline.html");
         })
     );
     return;
@@ -65,7 +65,7 @@ self.addEventListener("fetch", (event) => {
           caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
           return response;
         })
-        .catch(() => caches.match("/offline.html"));
+        .catch(() => caches.match("./offline.html"));
     })
   );
 });
