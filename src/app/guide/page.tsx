@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { Card } from "@/components/ui";
 
 const sections = [
@@ -79,10 +78,10 @@ export default function GuidePage() {
       <Card>
         <h3 className="mb-3 text-lg font-semibold">建議日常順序</h3>
         <div className="grid gap-2 sm:grid-cols-4">
-          <Link className="rounded-md bg-oat px-3 py-3 text-sm font-semibold" href="/daily-log">1. 今日紀錄</Link>
-          <Link className="rounded-md bg-oat px-3 py-3 text-sm font-semibold" href="/workout-plan">2. 今日課表</Link>
-          <Link className="rounded-md bg-oat px-3 py-3 text-sm font-semibold" href="/training-log">3. 訓練紀錄</Link>
-          <Link className="rounded-md bg-oat px-3 py-3 text-sm font-semibold" href="/weekly-review">4. 每週回顧</Link>
+          <a className="rounded-md bg-oat px-3 py-3 text-sm font-semibold" href="./daily-log.html">1. 今日紀錄</a>
+          <a className="rounded-md bg-oat px-3 py-3 text-sm font-semibold" href="./workout-plan.html">2. 今日課表</a>
+          <a className="rounded-md bg-oat px-3 py-3 text-sm font-semibold" href="./training-log.html">3. 訓練紀錄</a>
+          <a className="rounded-md bg-oat px-3 py-3 text-sm font-semibold" href="./weekly-review.html">4. 每週回顧</a>
         </div>
       </Card>
     </main>

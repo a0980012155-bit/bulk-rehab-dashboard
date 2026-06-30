@@ -1,9 +1,13 @@
-const CACHE_NAME = "bulk-dashboard-v1";
+const CACHE_NAME = "bulk-dashboard-v2";
 const APP_SHELL = [
   "./",
   "./daily-log.html",
   "./workout-plan.html",
   "./training-log.html",
+  "./weekly-review.html",
+  "./rehab-settings.html",
+  "./exercise-library.html",
+  "./guide.html",
   "./settings.html",
   "./offline.html",
   "./manifest.webmanifest",

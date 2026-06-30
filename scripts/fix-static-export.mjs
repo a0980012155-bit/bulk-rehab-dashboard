@@ -33,6 +33,7 @@ for (const file of htmlFiles) {
     .replaceAll('href="/weekly-review"', 'href="./weekly-review.html"')
     .replaceAll('href="/rehab-settings"', 'href="./rehab-settings.html"')
     .replaceAll('href="/exercise-library"', 'href="./exercise-library.html"')
+    .replaceAll('href="/guide"', 'href="./guide.html"')
     .replaceAll('href="/settings"', 'href="./settings.html"');
   await fs.writeFile(file, html);
 }

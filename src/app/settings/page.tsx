@@ -1,7 +1,6 @@
 "use client";
 
 import { FormEvent } from "react";
-import Link from "next/link";
 import { Button, Card, Field, StatCard } from "@/components/ui";
 import { exportAppData, saveSettingsOffline } from "@/lib/offline-db";
 import { calculateMacroTargets } from "@/lib/nutrition";
@@ -74,9 +73,9 @@ export default function SettingsPage() {
         <StatCard label="碳水目標" value={`${macros.carbsTargetG} g`} />
         <Card>
           <p className="text-sm text-stone-500">不知道怎麼用最順？</p>
-          <Link href="/guide" className="mt-2 inline-flex rounded-md bg-ink px-4 py-2 text-sm font-semibold text-white">
+          <a href="./guide.html" className="mt-2 inline-flex rounded-md bg-ink px-4 py-2 text-sm font-semibold text-white">
             打開使用指南
-          </Link>
+          </a>
         </Card>
       </div>
     </main>

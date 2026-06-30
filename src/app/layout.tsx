@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { Activity, BarChart3, BookOpen, CalendarCheck, Dumbbell, HelpCircle, Settings, SquarePen } from "lucide-react";
 import { PwaRegister } from "@/components/pwa-register";
 import "./globals.css";
@@ -27,23 +26,23 @@ export const metadata: Metadata = {
 };
 
 const navItems = [
-  { href: "/", label: "儀表板", icon: BarChart3 },
-  { href: "/daily-log", label: "今日紀錄", icon: SquarePen },
-  { href: "/workout-plan", label: "今日課表", icon: CalendarCheck },
-  { href: "/training-log", label: "訓練紀錄", icon: Dumbbell },
-  { href: "/weekly-review", label: "每週回顧", icon: Activity },
-  { href: "/rehab-settings", label: "復健設定", icon: Settings },
-  { href: "/exercise-library", label: "動作庫", icon: BookOpen },
-  { href: "/guide", label: "使用指南", icon: HelpCircle },
-  { href: "/settings", label: "設定", icon: Settings }
+  { href: "./index.html", label: "儀表板", icon: BarChart3 },
+  { href: "./daily-log.html", label: "今日紀錄", icon: SquarePen },
+  { href: "./workout-plan.html", label: "今日課表", icon: CalendarCheck },
+  { href: "./training-log.html", label: "訓練紀錄", icon: Dumbbell },
+  { href: "./weekly-review.html", label: "每週回顧", icon: Activity },
+  { href: "./rehab-settings.html", label: "復健設定", icon: Settings },
+  { href: "./exercise-library.html", label: "動作庫", icon: BookOpen },
+  { href: "./guide.html", label: "使用指南", icon: HelpCircle },
+  { href: "./settings.html", label: "設定", icon: Settings }
 ];
 
 const bottomNavItems = [
-  { href: "/", label: "儀表板", icon: BarChart3 },
-  { href: "/daily-log", label: "今日紀錄", icon: SquarePen },
-  { href: "/workout-plan", label: "今日課表", icon: CalendarCheck },
-  { href: "/training-log", label: "訓練紀錄", icon: Dumbbell },
-  { href: "/settings", label: "設定", icon: Settings }
+  { href: "./index.html", label: "儀表板", icon: BarChart3 },
+  { href: "./daily-log.html", label: "今日紀錄", icon: SquarePen },
+  { href: "./workout-plan.html", label: "今日課表", icon: CalendarCheck },
+  { href: "./training-log.html", label: "訓練紀錄", icon: Dumbbell },
+  { href: "./settings.html", label: "設定", icon: Settings }
 ];
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
@@ -61,14 +60,14 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               {navItems.map((item) => {
                 const Icon = item.icon;
                 return (
-                  <Link
+                  <a
                     key={item.href}
                     href={item.href}
                     className="flex flex-col items-center gap-1 rounded-md px-2 py-2 text-stone-100 transition hover:bg-white/15 sm:flex-row sm:px-3"
                   >
                     <Icon size={16} />
                     <span>{item.label}</span>
-                  </Link>
+                  </a>
                 );
               })}
             </nav>
@@ -79,10 +78,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           {bottomNavItems.map((item) => {
             const Icon = item.icon;
             return (
-              <Link key={item.href} href={item.href} className="flex flex-col items-center gap-1 rounded-md px-1 py-1.5 text-[11px] font-medium text-stone-700">
+              <a key={item.href} href={item.href} className="flex flex-col items-center gap-1 rounded-md px-1 py-1.5 text-[11px] font-medium text-stone-700">
                 <Icon size={18} />
                 <span>{item.label}</span>
-              </Link>
+              </a>
             );
           })}
         </nav>
